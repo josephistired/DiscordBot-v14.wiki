@@ -1,5 +1,3 @@
-Welcome to the DiscordBot-v14 wiki!
-
 ![discord.js](https://discordjs.guide/meta-image.png)
 
 # ⬆️ DiscordBot-v14
@@ -66,6 +64,8 @@ if (command.developer && interaction.user.id !== "Place Your Discord Account ID 
 | song               | Displays lyrics of a song                              | Utilities  | <img src="./Assets/checkmark.gif" width="25%" height="25%"/> |
 
 ## ⏲️ Future Commands & Systems
+
+Want more information on when things are coming? [Click Here](https://github.com/users/josephistired/projects/4)
 
 | System / Command         | Description         | Status                                                        |
 | ------------------------ | ------------------- | ------------------------------------------------------------- |
