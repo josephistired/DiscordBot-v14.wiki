@@ -65,7 +65,7 @@ if (command.developer && interaction.user.id !== "Place Your Discord Account ID 
 | status             | Displays the status of the bot and database connection | Utilities  | <img src="./Assets/checkmark.gif" width="25%" height="25%"/> |
 | song               | Displays lyrics of a song                              | Utilities  | <img src="./Assets/checkmark.gif" width="25%" height="25%"/> |
 
-## Future Commands & Systems
+## ⏲️ Future Commands & Systems
 
 | System / Command         | Description         | Status                                                        |
 | ------------------------ | ------------------- | ------------------------------------------------------------- |
