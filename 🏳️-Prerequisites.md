@@ -1,4 +1,3 @@
-# 🏳️ Prerequisites
 You will need a few things before hosting this bot for your own use! Please make sure to have have all the prerequisites before starting.
 
 1. [Discord Bot Token](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot)
