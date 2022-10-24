@@ -3,7 +3,7 @@
 For this bot to run correctly you need to define some variables! By using your text editor, edit the following.
 
 
-_Edit the config.json file in the Configuration folder._
+1. _Edit the config.json file in the Configuration folder._
 
 ```json
 {
@@ -12,7 +12,7 @@ _Edit the config.json file in the Configuration folder._
 }
 ```
 
-_Edit the SlashCommand.js file in the Events/Interactions Folder_
+2. _Edit the SlashCommand.js file in the Events/Interactions Folder_
 
 ```js
 if (command.developer && interaction.user.id !== "Place Your Discord Account ID Here.")
