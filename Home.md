@@ -14,7 +14,7 @@ An open-source discord bot based on [discord.js](https://discord.js.org/#/) v14,
 
 </div>
 
-# **Please follow the order given to run the bot!**
+# **Guide!**
 
 # 1. [🏳️ Prerequisites](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%8F%B3%EF%B8%8F-Prerequisites)
 # 2. [🖥️ Getting Started](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%96%A5%EF%B8%8F-Getting-Started)
@@ -24,4 +24,10 @@ An open-source discord bot based on [discord.js](https://discord.js.org/#/) v14,
 
 **That's all! If you followed the guide in order, the bot should now be running! Look below for more information on commands, systems, etc.**
 
-
+# **Miscellaneous**
+ * [💬 Commands](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%92%AC-Commands)
+ * [🎊 Current Systems](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%8E%8A-Current-Systems)
+ * [⏲️ Future Systems](https://github.com/josephistired/DiscordBot-v14/wiki/%E2%8F%B2%EF%B8%8F-Future-Systems)
+ * [🆘 Contribution](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%86%98-Contribution)
+ * [🙏 Acknowledgements](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%99%8F-Acknowledgements)
+ * [📖 License](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%93%96-License)
