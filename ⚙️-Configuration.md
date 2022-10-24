@@ -17,4 +17,6 @@ _Edit the SlashCommand.js file in the Events/Interactions Folder_
 ```js
 if (command.developer && interaction.user.id !== "Place Your Discord Account ID Here.")
 ```
+
+_After completing the Configuration, please go to [💫 Running The Bot](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%92%AB-Running-The-Botn)!_
  
