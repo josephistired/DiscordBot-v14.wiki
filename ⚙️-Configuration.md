@@ -18,5 +18,5 @@ For this bot to run correctly you need to define some variables! By using your t
 if (command.developer && interaction.user.id !== "Place Your Discord Account ID Here.")
 ```
 
-_After completing the Configuration, please go to [💫 Running The Bot](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%92%AB-Running-The-Botn)!_
+_After completing the Configuration, please go to [💫 Running The Bot](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%92%AB-Running-The-Bot)!_
  
