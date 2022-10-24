@@ -1,10 +1,17 @@
 # Welcome to the DiscordBot-v14 wiki!
-![Github Issues](https://img.shields.io/github/issues/josephistired/DiscordBot-v14?style=for-the-badge)
-![Github License](https://img.shields.io/github/license/josephistired/DiscordBot-v14?style=for-the-badge)
-
-An open-source discord bot based on [discord.js](https://discord.js.org/#/) v14, and that is easy to run yourself!
 
 ![Discord.js](https://discord.js.org/static/logo.svg)
+
+<div align="center">
+
+An open-source discord bot based on [discord.js](https://discord.js.org/#/) v14, and that is easy to run yourself! </p>
+
+![Github Issues](https://img.shields.io/github/issues/josephistired/DiscordBot-v14?color=red&style=for-the-badge)
+![Github License](https://img.shields.io/github/license/josephistired/DiscordBot-v14?color=black&style=for-the-badge)
+![Maintenance](https://img.shields.io/maintenance/yes/2022?style=for-the-badge)
+![Last Commit](https://img.shields.io/github/last-commit/josephistired/DiscordBot-v14?style=for-the-badge)
+
+</div>
 
 # **Please follow the order given to run the bot!**
 
