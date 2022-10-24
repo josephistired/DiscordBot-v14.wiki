@@ -1,8 +1,9 @@
+<div align="center">
+
 # Welcome to the DiscordBot-v14 wiki!
 
 ![Discord.js](https://discord.js.org/static/logo.svg)
 
-<div align="center">
 
 An open-source discord bot based on [discord.js](https://discord.js.org/#/) v14, and that is easy to run yourself! </p>
 
