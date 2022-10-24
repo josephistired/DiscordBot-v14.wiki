@@ -21,6 +21,7 @@ docker run -d discordbot-v14
 ```
 
 
+_After completing the Running The Bot, please go to [https://github.com/josephistired/DiscordBot-v14/wiki/%E2%96%B6%EF%B8%8F-Home](https://github.com/josephistired/DiscordBot-v14/wiki/%F0%9F%96%A5%EF%B8%8F-Getting-Started) to learn about the commands, systems, etc!_
 
 
 
