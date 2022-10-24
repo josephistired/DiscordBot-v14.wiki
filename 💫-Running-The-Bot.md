@@ -24,4 +24,4 @@ docker run -d discordbot-v14
 
 
 
-## That's all! The bot should be running! 
+
