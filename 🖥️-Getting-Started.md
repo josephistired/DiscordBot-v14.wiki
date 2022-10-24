@@ -5,5 +5,6 @@
 ```
 git clone https://github.com/josephistired/DiscordBot-v14.git
 cd DiscordBot-v14
-npm install
 ```
+
+_After completing the Getting Started, please go to [⚙️ Configuration](https://github.com/josephistired/DiscordBot-v14/wiki/%E2%9A%99%EF%B8%8F-Configuration)!_
